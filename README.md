@@ -6,10 +6,10 @@
 
 | 難度 | 題數 |
 | :---: | ---: |
-| 🟢 Easy | 28 |
+| 🟢 Easy | 29 |
 | 🟡 Medium | 14 |
 | 🔴 Hard | 4 |
-| **Total** | **47** |
+| **Total** | **48** |
 
 ## 📌 需要複習
 
@@ -38,7 +38,7 @@
 | Tag | 題數 |
 | :--- | ---: |
 | Array | 26 |
-| String | 13 |
+| String | 14 |
 | Math | 11 |
 | Hash Table | 9 |
 | Sorting | 7 |
@@ -98,6 +98,7 @@
 | 1385 | Find the Distance Value Between Two Arrays | 🟢 Easy | - | 1 | Array, Two Pointers, Binary Search, Sorting | [🔗](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | [C++](./solutions/1385.find-the-distance-value-between-two-arrays.cpp) |
 | 1614 | Maximum Nesting Depth of the Parentheses | 🟢 Easy | - | 1 | String, Stack, Bracket Sequences | [🔗](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) | [C++](./solutions/1614.maximum-nesting-depth-of-the-parentheses.cpp) |
 | 1621 | Number of Sets of K Non-Overlapping Line Segments | 🟡 Medium | ⚠️ 不熟 | 1 | Math, Dynamic Programming, Combinatorics, Prefix Sum | [🔗](https://leetcode.com/problems/number-of-sets-of-k-non-overlapping-line-segments/) | [C++](./solutions/1621.number-of-sets-of-k-non-overlapping-line-segments.cpp) |
+| 1844 | Replace All Digits with Characters | 🟢 Easy | - | 1 | String | [🔗](https://leetcode.com/problems/replace-all-digits-with-characters/) | [C++](./solutions/1844.replace-all-digits-with-characters.cpp) |
 | 2089 | Find Target Indices After Sorting Array | 🟢 Easy | - | 1 | Array, Binary Search, Sorting | [🔗](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | [C++](./solutions/2089.find-target-indices-after-sorting-array.cpp) |
 | 2124 | Check if All A's Appears Before All B's | 🟢 Easy | - | 1 | String | [🔗](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | [C++](./solutions/2124.check-if-all-as-appears-before-all-bs.cpp) |
 | 2243 | Calculate Digit Sum of a String | 🟢 Easy | - | 1 | String, Simulation | [🔗](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | [C++](./solutions/2243.calculate-digit-sum-of-a-string.cpp) |
@@ -127,6 +128,7 @@
 
 | 題號 | 題目名稱 | 解題日期 |
 | :---: | :--- | :---: |
+| 1844 | Replace All Digits with Characters | 2026-12-13 |
 | 3884 | First Matching Character From Both Ends | 2026-12-04 |
 | 3360 | Stone Removal Game | 2026-11-26 |
 | 3411 | Maximum Subarray With Equal Products | 2026-11-24 |
@@ -136,5 +138,4 @@
 | 3105 | Longest Strictly Increasing or Strictly Decreasing Subarray | 2026-11-13 |
 | 1385 | Find the Distance Value Between Two Arrays | 2026-11-06 |
 | 3736 | Minimum Moves to Equal Array Elements III | 2026-11-03 |
-| 3963 | Create Grid With Exactly One Path | 2026-10-27 |
 
