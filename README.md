@@ -6,10 +6,10 @@
 
 | 難度 | 題數 |
 | :---: | ---: |
-| 🟢 Easy | 24 |
+| 🟢 Easy | 29 |
 | 🟡 Medium | 14 |
 | 🔴 Hard | 4 |
-| **Total** | **43** |
+| **Total** | **48** |
 
 ## 📌 需要複習
 
@@ -37,20 +37,21 @@
 
 | Tag | 題數 |
 | :--- | ---: |
-| Array | 25 |
-| String | 11 |
+| Array | 26 |
+| String | 14 |
+| Math | 11 |
 | Hash Table | 9 |
-| Math | 9 |
 | Sorting | 7 |
+| Two Pointers | 6 |
 | Dynamic Programming | 5 |
 | Prefix Sum | 5 |
 | Stack | 5 |
-| Two Pointers | 5 |
 | Binary Search | 4 |
 | Bracket Sequences | 3 |
-| Enumeration | 2 |
+| Enumeration | 3 |
+| Simulation | 3 |
 | Matrix | 2 |
-| Simulation | 2 |
+| Sliding Window | 2 |
 | Binary Indexed Tree | 1 |
 | Binary Tree | 1 |
 | Bucket Sort | 1 |
@@ -63,10 +64,10 @@
 | Greedy | 1 |
 | Heap (Priority Queue) | 1 |
 | Monotonic Stack | 1 |
+| Number Theory | 1 |
 | Quickselect | 1 |
 | Recursion | 1 |
 | Segment Tree | 1 |
-| Sliding Window | 1 |
 | Tree | 1 |
 | Union-Find | 1 |
 
@@ -97,14 +98,18 @@
 | 1385 | Find the Distance Value Between Two Arrays | 🟢 Easy | - | 1 | Array, Two Pointers, Binary Search, Sorting | [🔗](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | [C++](./solutions/1385.find-the-distance-value-between-two-arrays.cpp) |
 | 1614 | Maximum Nesting Depth of the Parentheses | 🟢 Easy | - | 1 | String, Stack, Bracket Sequences | [🔗](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) | [C++](./solutions/1614.maximum-nesting-depth-of-the-parentheses.cpp) |
 | 1621 | Number of Sets of K Non-Overlapping Line Segments | 🟡 Medium | ⚠️ 不熟 | 1 | Math, Dynamic Programming, Combinatorics, Prefix Sum | [🔗](https://leetcode.com/problems/number-of-sets-of-k-non-overlapping-line-segments/) | [C++](./solutions/1621.number-of-sets-of-k-non-overlapping-line-segments.cpp) |
+| 1844 | Replace All Digits with Characters | 🟢 Easy | - | 3 | String | [🔗](https://leetcode.com/problems/replace-all-digits-with-characters/) | [C++](./solutions/1844.replace-all-digits-with-characters.cpp) |
 | 2089 | Find Target Indices After Sorting Array | 🟢 Easy | - | 1 | Array, Binary Search, Sorting | [🔗](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | [C++](./solutions/2089.find-target-indices-after-sorting-array.cpp) |
+| 2124 | Check if All A's Appears Before All B's | 🟢 Easy | - | 1 | String | [🔗](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | [C++](./solutions/2124.check-if-all-as-appears-before-all-bs.cpp) |
 | 2243 | Calculate Digit Sum of a String | 🟢 Easy | - | 1 | String, Simulation | [🔗](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | [C++](./solutions/2243.calculate-digit-sum-of-a-string.cpp) |
 | 2265 | Count Nodes Equal to Average of Subtree | 🟡 Medium | ⚠️ 不熟 | 1 | Tree, Depth-First Search, Binary Tree | [🔗](https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree/) | [C++](./solutions/2265.count-nodes-equal-to-average-of-subtree.cpp) |
 | 2409 | Count Days Spent Together | 🟢 Easy | - | 1 | Math, String | [🔗](https://leetcode.com/problems/count-days-spent-together/) | [C++](./solutions/2409.count-days-spent-together.cpp) |
 | 2778 | Sum of Squares of Special Elements  | 🟢 Easy | - | 1 | Array, Enumeration | [🔗](https://leetcode.com/problems/sum-of-squares-of-special-elements/) | [C++](./solutions/2778.sum-of-squares-of-special-elements.cpp) |
 | 2913 | Subarrays Distinct Element Sum of Squares I | 🟢 Easy | - | 1 | Array, Hash Table, Binary Indexed Tree, Segment Tree | [🔗](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | [C++](./solutions/2913.subarrays-distinct-element-sum-of-squares-i.cpp) |
 | 3105 | Longest Strictly Increasing or Strictly Decreasing Subarray | 🟢 Easy | - | 2 | Array | [🔗](https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray/) | [C++](./solutions/3105.longest-strictly-increasing-or-strictly-decreasing-subarray.cpp) |
+| 3360 | Stone Removal Game | 🟢 Easy | - | 1 | Math, Simulation | [🔗](https://leetcode.com/problems/stone-removal-game/) | [C++](./solutions/3360.stone-removal-game.cpp) |
 | 3364 | Minimum Positive Sum Subarray  | 🟢 Easy | - | 2 | Array, Sliding Window, Prefix Sum | [🔗](https://leetcode.com/problems/minimum-positive-sum-subarray/) | [C++](./solutions/3364.minimum-positive-sum-subarray.cpp) |
+| 3411 | Maximum Subarray With Equal Products | 🟢 Easy | - | 1 | Array, Math, Sliding Window, Enumeration, Number Theory | [🔗](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | [C++](./solutions/3411.maximum-subarray-with-equal-products.cpp) |
 | 3414 | Maximum Score of Non-overlapping Intervals | 🔴 Hard | ⚠️ 不熟 | 1 | Array, Binary Search, Dynamic Programming, Sorting | [🔗](https://leetcode.com/problems/maximum-score-of-non-overlapping-intervals/) | [C++](./solutions/3414.maximum-score-of-non-overlapping-intervals.cpp) |
 | 3483 | Unique 3-Digit Even Numbers | 🟢 Easy | - | 1 | Array, Hash Table, Recursion, Enumeration | [🔗](https://leetcode.com/problems/unique-3-digit-even-numbers/) | [C++](./solutions/3483.unique-3-digit-even-numbers.cpp) |
 | 3498 | Reverse Degree of a String | 🟢 Easy | - | 1 | String, Simulation | [🔗](https://leetcode.com/problems/reverse-degree-of-a-string/) | [C++](./solutions/3498.reverse-degree-of-a-string.cpp) |
@@ -114,6 +119,7 @@
 | 3871 | Count Commas in Range II | 🟡 Medium | ⚠️ 不熟 | 1 | Math | [🔗](https://leetcode.com/problems/count-commas-in-range-ii/) | [C++](./solutions/3871.count-commas-in-range-ii.cpp) |
 | 3875 | Construct Uniform Parity Array I | 🟢 Easy | - | 1 | Array, Math | [🔗](https://leetcode.com/problems/construct-uniform-parity-array-i/) | [C++](./solutions/3875.construct-uniform-parity-array-i.cpp) |
 | 3876 | Construct Uniform Parity Array II | 🟡 Medium | - | 1 | Array, Math | [🔗](https://leetcode.com/problems/construct-uniform-parity-array-ii/) | [C++](./solutions/3876.construct-uniform-parity-array-ii.cpp) |
+| 3884 | First Matching Character From Both Ends | 🟢 Easy | - | 1 | Two Pointers, String | [🔗](https://leetcode.com/problems/first-matching-character-from-both-ends/) | [C++](./solutions/3884.first-matching-character-from-both-ends.cpp) |
 | 3903 | Smallest Stable Index I | 🟢 Easy | - | 1 | Array, Prefix Sum | [🔗](https://leetcode.com/problems/smallest-stable-index-i/) | [C++](./solutions/3903.smallest-stable-index-i.cpp) |
 | 3904 | Smallest Stable Index II | 🟡 Medium | - | 2 | Array, Prefix Sum | [🔗](https://leetcode.com/problems/smallest-stable-index-ii/) | [C++](./solutions/3904.smallest-stable-index-ii.cpp) |
 | 3963 | Create Grid With Exactly One Path | 🟢 Easy | - | 1 | - | [🔗](https://leetcode.com/problems/create-grid-with-exactly-one-path/) | [C++](./solutions/3963.create-grid-with-exactly-one-path.cpp) |
@@ -122,14 +128,14 @@
 
 | 題號 | 題目名稱 | 解題日期 |
 | :---: | :--- | :---: |
+| 1844 | Replace All Digits with Characters | 2026-12-13 |
+| 3884 | First Matching Character From Both Ends | 2026-12-04 |
+| 3360 | Stone Removal Game | 2026-11-26 |
+| 3411 | Maximum Subarray With Equal Products | 2026-11-24 |
+| 2124 | Check if All A's Appears Before All B's | 2026-11-22 |
 | 2243 | Calculate Digit Sum of a String | 2026-11-17 |
 | 3364 | Minimum Positive Sum Subarray  | 2026-11-17 |
 | 3105 | Longest Strictly Increasing or Strictly Decreasing Subarray | 2026-11-13 |
 | 1385 | Find the Distance Value Between Two Arrays | 2026-11-06 |
 | 3736 | Minimum Moves to Equal Array Elements III | 2026-11-03 |
-| 3963 | Create Grid With Exactly One Path | 2026-10-27 |
-| 2409 | Count Days Spent Together | 2026-10-24 |
-| 2089 | Find Target Indices After Sorting Array | 2026-10-19 |
-| 2913 | Subarrays Distinct Element Sum of Squares I | 2026-10-15 |
-| 2778 | Sum of Squares of Special Elements  | 2026-10-11 |
 
