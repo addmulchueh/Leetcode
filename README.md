@@ -6,10 +6,10 @@
 
 | 難度 | 題數 |
 | :---: | ---: |
-| 🟢 Easy | 29 |
+| 🟢 Easy | 30 |
 | 🟡 Medium | 14 |
 | 🔴 Hard | 4 |
-| **Total** | **48** |
+| **Total** | **49** |
 
 ## 📌 需要複習
 
@@ -37,12 +37,12 @@
 
 | Tag | 題數 |
 | :--- | ---: |
-| Array | 26 |
-| String | 14 |
+| Array | 27 |
+| String | 15 |
 | Math | 11 |
 | Hash Table | 9 |
 | Sorting | 7 |
-| Two Pointers | 6 |
+| Two Pointers | 7 |
 | Dynamic Programming | 5 |
 | Prefix Sum | 5 |
 | Stack | 5 |
@@ -99,6 +99,7 @@
 | 1614 | Maximum Nesting Depth of the Parentheses | 🟢 Easy | - | 1 | String, Stack, Bracket Sequences | [🔗](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) | [C++](./solutions/1614.maximum-nesting-depth-of-the-parentheses.cpp) |
 | 1621 | Number of Sets of K Non-Overlapping Line Segments | 🟡 Medium | ⚠️ 不熟 | 1 | Math, Dynamic Programming, Combinatorics, Prefix Sum | [🔗](https://leetcode.com/problems/number-of-sets-of-k-non-overlapping-line-segments/) | [C++](./solutions/1621.number-of-sets-of-k-non-overlapping-line-segments.cpp) |
 | 1844 | Replace All Digits with Characters | 🟢 Easy | - | 3 | String | [🔗](https://leetcode.com/problems/replace-all-digits-with-characters/) | [C++](./solutions/1844.replace-all-digits-with-characters.cpp) |
+| 1961 | Check If String Is a Prefix of Array | 🟢 Easy | - | 1 | Array, Two Pointers, String | [🔗](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | [C++](./solutions/1961.check-if-string-is-a-prefix-of-array.cpp) |
 | 2089 | Find Target Indices After Sorting Array | 🟢 Easy | - | 1 | Array, Binary Search, Sorting | [🔗](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | [C++](./solutions/2089.find-target-indices-after-sorting-array.cpp) |
 | 2124 | Check if All A's Appears Before All B's | 🟢 Easy | - | 1 | String | [🔗](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | [C++](./solutions/2124.check-if-all-as-appears-before-all-bs.cpp) |
 | 2243 | Calculate Digit Sum of a String | 🟢 Easy | - | 1 | String, Simulation | [🔗](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | [C++](./solutions/2243.calculate-digit-sum-of-a-string.cpp) |
@@ -128,6 +129,7 @@
 
 | 題號 | 題目名稱 | 解題日期 |
 | :---: | :--- | :---: |
+| 1961 | Check If String Is a Prefix of Array | 2026-12-19 |
 | 1844 | Replace All Digits with Characters | 2026-12-13 |
 | 3884 | First Matching Character From Both Ends | 2026-12-04 |
 | 3360 | Stone Removal Game | 2026-11-26 |
@@ -137,5 +139,4 @@
 | 3364 | Minimum Positive Sum Subarray  | 2026-11-17 |
 | 3105 | Longest Strictly Increasing or Strictly Decreasing Subarray | 2026-11-13 |
 | 1385 | Find the Distance Value Between Two Arrays | 2026-11-06 |
-| 3736 | Minimum Moves to Equal Array Elements III | 2026-11-03 |
 
