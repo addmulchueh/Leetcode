@@ -6,10 +6,10 @@
 
 | 難度 | 題數 |
 | :---: | ---: |
-| 🟢 Easy | 30 |
+| 🟢 Easy | 31 |
 | 🟡 Medium | 14 |
 | 🔴 Hard | 4 |
-| **Total** | **49** |
+| **Total** | **50** |
 
 ## 📌 需要複習
 
@@ -38,10 +38,10 @@
 | Tag | 題數 |
 | :--- | ---: |
 | Array | 27 |
-| String | 15 |
+| String | 16 |
 | Math | 11 |
-| Hash Table | 9 |
-| Sorting | 7 |
+| Hash Table | 10 |
+| Sorting | 8 |
 | Two Pointers | 7 |
 | Dynamic Programming | 5 |
 | Prefix Sum | 5 |
@@ -50,18 +50,18 @@
 | Bracket Sequences | 3 |
 | Enumeration | 3 |
 | Simulation | 3 |
+| Counting | 2 |
+| Greedy | 2 |
 | Matrix | 2 |
 | Sliding Window | 2 |
 | Binary Indexed Tree | 1 |
 | Binary Tree | 1 |
 | Bucket Sort | 1 |
 | Combinatorics | 1 |
-| Counting | 1 |
 | Depth-First Search | 1 |
 | Design | 1 |
 | Divide and Conquer | 1 |
 | Geometry | 1 |
-| Greedy | 1 |
 | Heap (Priority Queue) | 1 |
 | Monotonic Stack | 1 |
 | Number Theory | 1 |
@@ -114,6 +114,7 @@
 | 3414 | Maximum Score of Non-overlapping Intervals | 🔴 Hard | ⚠️ 不熟 | 1 | Array, Binary Search, Dynamic Programming, Sorting | [🔗](https://leetcode.com/problems/maximum-score-of-non-overlapping-intervals/) | [C++](./solutions/3414.maximum-score-of-non-overlapping-intervals.cpp) |
 | 3483 | Unique 3-Digit Even Numbers | 🟢 Easy | - | 1 | Array, Hash Table, Recursion, Enumeration | [🔗](https://leetcode.com/problems/unique-3-digit-even-numbers/) | [C++](./solutions/3483.unique-3-digit-even-numbers.cpp) |
 | 3498 | Reverse Degree of a String | 🟢 Easy | - | 1 | String, Simulation | [🔗](https://leetcode.com/problems/reverse-degree-of-a-string/) | [C++](./solutions/3498.reverse-degree-of-a-string.cpp) |
+| 3545 | Minimum Deletions for At Most K Distinct Characters | 🟢 Easy | - | 1 | Hash Table, String, Greedy, Sorting, Counting | [🔗](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | [C++](./solutions/3545.minimum-deletions-for-at-most-k-distinct-characters.cpp) |
 | 3550 | Smallest Index With Digit Sum Equal to Index | 🟢 Easy | - | 1 | Array, Math | [🔗](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) | [C++](./solutions/3550.smallest-index-with-digit-sum-equal-to-index.cpp) |
 | 3736 | Minimum Moves to Equal Array Elements III | 🟢 Easy | - | 1 | Array, Math | [🔗](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) | [C++](./solutions/3736.minimum-moves-to-equal-array-elements-iii.cpp) |
 | 3870 | Count Commas in Range | 🟢 Easy | - | 1 | Math | [🔗](https://leetcode.com/problems/count-commas-in-range/) | [C++](./solutions/3870.count-commas-in-range.cpp) |
@@ -129,6 +130,7 @@
 
 | 題號 | 題目名稱 | 解題日期 |
 | :---: | :--- | :---: |
+| 3545 | Minimum Deletions for At Most K Distinct Characters | 2026-12-22 |
 | 1961 | Check If String Is a Prefix of Array | 2026-12-19 |
 | 1844 | Replace All Digits with Characters | 2026-12-13 |
 | 3884 | First Matching Character From Both Ends | 2026-12-04 |
@@ -138,5 +140,4 @@
 | 2243 | Calculate Digit Sum of a String | 2026-11-17 |
 | 3364 | Minimum Positive Sum Subarray  | 2026-11-17 |
 | 3105 | Longest Strictly Increasing or Strictly Decreasing Subarray | 2026-11-13 |
-| 1385 | Find the Distance Value Between Two Arrays | 2026-11-06 |
 
