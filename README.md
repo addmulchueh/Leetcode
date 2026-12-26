@@ -6,10 +6,10 @@
 
 | 難度 | 題數 |
 | :---: | ---: |
-| 🟢 Easy | 31 |
+| 🟢 Easy | 32 |
 | 🟡 Medium | 14 |
 | 🔴 Hard | 4 |
-| **Total** | **50** |
+| **Total** | **51** |
 
 ## 📌 需要複習
 
@@ -37,19 +37,19 @@
 
 | Tag | 題數 |
 | :--- | ---: |
-| Array | 27 |
+| Array | 28 |
 | String | 16 |
+| Hash Table | 11 |
 | Math | 11 |
-| Hash Table | 10 |
-| Sorting | 8 |
+| Sorting | 9 |
 | Two Pointers | 7 |
 | Dynamic Programming | 5 |
 | Prefix Sum | 5 |
 | Stack | 5 |
 | Binary Search | 4 |
+| Simulation | 4 |
 | Bracket Sequences | 3 |
 | Enumeration | 3 |
-| Simulation | 3 |
 | Counting | 2 |
 | Greedy | 2 |
 | Matrix | 2 |
@@ -117,6 +117,7 @@
 | 3545 | Minimum Deletions for At Most K Distinct Characters | 🟢 Easy | - | 1 | Hash Table, String, Greedy, Sorting, Counting | [🔗](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | [C++](./solutions/3545.minimum-deletions-for-at-most-k-distinct-characters.cpp) |
 | 3550 | Smallest Index With Digit Sum Equal to Index | 🟢 Easy | - | 1 | Array, Math | [🔗](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) | [C++](./solutions/3550.smallest-index-with-digit-sum-equal-to-index.cpp) |
 | 3736 | Minimum Moves to Equal Array Elements III | 🟢 Easy | - | 1 | Array, Math | [🔗](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) | [C++](./solutions/3736.minimum-moves-to-equal-array-elements-iii.cpp) |
+| 3842 | Toggle Light Bulbs | 🟢 Easy | - | 1 | Array, Hash Table, Sorting, Simulation | [🔗](https://leetcode.com/problems/toggle-light-bulbs/) | [C++](./solutions/3842.toggle-light-bulbs.cpp) |
 | 3870 | Count Commas in Range | 🟢 Easy | - | 1 | Math | [🔗](https://leetcode.com/problems/count-commas-in-range/) | [C++](./solutions/3870.count-commas-in-range.cpp) |
 | 3871 | Count Commas in Range II | 🟡 Medium | ⚠️ 不熟 | 1 | Math | [🔗](https://leetcode.com/problems/count-commas-in-range-ii/) | [C++](./solutions/3871.count-commas-in-range-ii.cpp) |
 | 3875 | Construct Uniform Parity Array I | 🟢 Easy | - | 1 | Array, Math | [🔗](https://leetcode.com/problems/construct-uniform-parity-array-i/) | [C++](./solutions/3875.construct-uniform-parity-array-i.cpp) |
@@ -130,6 +131,7 @@
 
 | 題號 | 題目名稱 | 解題日期 |
 | :---: | :--- | :---: |
+| 3842 | Toggle Light Bulbs | 2026-12-27 |
 | 3545 | Minimum Deletions for At Most K Distinct Characters | 2026-12-22 |
 | 1961 | Check If String Is a Prefix of Array | 2026-12-19 |
 | 1844 | Replace All Digits with Characters | 2026-12-13 |
@@ -139,5 +141,4 @@
 | 2124 | Check if All A's Appears Before All B's | 2026-11-22 |
 | 2243 | Calculate Digit Sum of a String | 2026-11-17 |
 | 3364 | Minimum Positive Sum Subarray  | 2026-11-17 |
-| 3105 | Longest Strictly Increasing or Strictly Decreasing Subarray | 2026-11-13 |
 
